@@ -1,0 +1,11 @@
+{
+  "api_key": "",
+  "api_base": "https://api.openai.com",
+  "model": "gpt-4o-mini",
+  "temperature": 0.4,
+  "timeout_seconds": 20,
+  "system_prompt": "Rewrite the user's flashcard question with different wording while preserving exact meaning. Return only the rewritten question.",
+  "deck_name": "",
+  "field_index": 0,
+  "max_notes": 0
+}
